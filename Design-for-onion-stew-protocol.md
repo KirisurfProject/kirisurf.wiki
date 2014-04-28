@@ -14,4 +14,15 @@ The stew layer provides a reliable transport layer preserving message boundaries
 
 ### Message format
 
-Nothing 
+The message format is as follows:
+
+    8 bytes sequence number (big endian)
+    2 bytes payload length (big endian)
+    payload
+
+### Message reordering
+
+A hashtable can be used to implement message reordering. For each incoming message, place in hashtable mapping sequence number to payload. After receiving each message, try to flush the hashtable.
+
+This is vulnerable to a DoS attack in which the attacker repeatedly sends messages with extremely large sequence numbers, exhausting memory. Thus, if the hashtable gets too large the stew should be destroyed.
+
