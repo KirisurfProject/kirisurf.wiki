@@ -70,4 +70,4 @@ Send data using the `M_DATA` message type.
 
 ### Flow control
 
-Every 50 messages received, `M_SEND` should be sent.
+Every 256 messages received, `M_SEND` should be sent. This is a simple stop-and-wait flow control system to prevent one slow reader from blocking everybody else. Things such as ACKs are obviously all handled by TCP.
