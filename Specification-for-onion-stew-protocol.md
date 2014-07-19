@@ -1,3 +1,9 @@
+**NOTE!!! This protocol is currently not in use, and is experimental. A preliminary implementation is in the ll/onionstew folder!**
+
+
+***
+
+
 Kirisurf uses a unique "onion stew" circuit organization method. In this system, each *stew* represents an abstract multiplexer that multiplexes many TCP connections. Underlying each stew are multiple *subcircuits* over which the stew's data stream is demultiplexed.
 
 ## Stew initialization and termination
