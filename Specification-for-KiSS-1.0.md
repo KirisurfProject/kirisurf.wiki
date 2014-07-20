@@ -1,6 +1,6 @@
 ## Introduction
 
-KiSS (Kirisurf Secure Sockets) is a secure channel implementation. Essentially, it does what TLS does, but in a much more simple and, well, KISS (Keep It Simple, Stupid) way. This makes it very simple to implement securely.
+KiSS (Kirisurf Secure Sockets) 1.0 is a secure channel implementation. Essentially, it does what TLS does, but in a much more simple and, well, KISS (Keep It Simple, Stupid) way. This makes it very simple to implement securely.
 
 ## Key exchange
 
