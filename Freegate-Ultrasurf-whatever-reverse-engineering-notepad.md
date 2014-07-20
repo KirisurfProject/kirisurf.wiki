@@ -1,0 +1,9 @@
+# Freegate
+
+## IP address dumping
+
+We can easily dump IP addresses by turning off the Internet connection, running Freegate, and then doing a memory dump using `gdb`. Of course Freegate would be running Wine.
+
+[ZIP archive containing dumped memory core and output of an IP address grep on strings.](https://mega.co.nz/#!CEZSBS4S!rC7ae8RlKoAFDEPoNw-BOKSWSKm0MrSgOuJRdYYhxM4)
+
+# Ultrasurf
