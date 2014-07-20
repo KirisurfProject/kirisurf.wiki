@@ -1,3 +1,5 @@
+This page details reverse engineering efforts on closed-source censorship circumvention systems for research purposes.
+
 # Freegate
 
 ## IP address dumping
